@@ -52,7 +52,7 @@ MiniOHT/
 ### 方式一：通过 Unity 编辑器运行（开发者）
 1. 克隆本仓库到本地（注意路径中不要包含中文）：
    ```bash
-   git clone https://github.com/<your-username>/MiniOHT.git
+   git clone https://github.com/HarryChu0o/MiniOHT.git
    ```
 2. 打开 **Unity Hub**，点击 **Add → Add project from disk**，选择项目根目录。
 3. 使用 **Unity 6.7 LTS（`6000.7.0f1`）** 打开项目。
